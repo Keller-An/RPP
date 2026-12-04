@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+strawberry-graphql
+SQLAlchemy[asyncio]
+asyncpg
+python-dotenv
+pytest
+pytest-asyncio
+httpx
+aiosqlite
